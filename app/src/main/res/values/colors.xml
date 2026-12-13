@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#0B0C0E</color>
+    <color name="surface_card">#14161A</color>
+    <color name="surface_elevated">#1B1E24</color>
+    <color name="stroke_hairline">#23262D</color>
+    <color name="stroke_subtle">#2D313B</color>
+
+    <color name="text_primary">#F3F5F8</color>
+    <color name="text_secondary">#8B92A0</color>
+    <color name="text_tertiary">#565D6B</color>
+
+    <color name="accent_emerald">#34D399</color>
+    <color name="accent_emerald_bg">#1A34D399</color>
+    <color name="accent_indigo">#818CF8</color>
+    <color name="accent_indigo_bg">#1F818CF8</color>
+    <color name="accent_danger">#F87171</color>
+    <color name="accent_danger_bg">#1AF87171</color>
+</resources>

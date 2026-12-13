@@ -1,0 +1,15 @@
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.jetbrains.kotlin.android) apply false
+    alias(libs.plugins.android.library) apply false
+}
+
+ext {
+    compileSdkVersion = 36
+    targetSdkVersion = 28
+    minSdk = 24
+    versionCode = 2
+    versionName = "2.0.0"
+    xVersion = '1.1.0'
+    hiddenApiBypass = '4.3'
+}

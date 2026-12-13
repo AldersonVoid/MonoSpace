@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MonoSpace</string>
+    <string name="tab_clones">My Clones</string>
+    <string name="tab_add_app">+ Add App</string>
+    <string name="search_apps_hint">Search apps to clone...</string>
+    <string name="empty_clones_title">No cloned apps yet</string>
+    <string name="empty_clones_sub">Tap + Add App to clone any app instantly. Multiple clones appear here as #1, #2, #3.</string>
+    <string name="btn_add_apps">+ Add App</string>
+</resources>

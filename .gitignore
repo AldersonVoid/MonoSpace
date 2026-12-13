@@ -1,0 +1,26 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+*/build/
+
+# Native / NDK
+.cxx/
+Bcore/.cxx/
+*.o
+*.so
+!Bcore/src/main/cpp/**/*.a
+
+# Local IDE & SDK config
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
